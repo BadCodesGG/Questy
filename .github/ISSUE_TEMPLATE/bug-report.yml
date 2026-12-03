@@ -1,0 +1,42 @@
+name: Bug report
+description: A quest did not update, a map shows something wrong, the app will not start, or something else is broken.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what Questy did instead. Name the quest or map if it is about one.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Quest tracking from the game logs
+        - Quest dashboard
+        - Maps
+        - Install or updates
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Questy version (from the installer name or Windows Settings > Apps) and Windows version.
+      placeholder: "Questy 0.2.1, Windows 11 24H2"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Questy log
+      description: Paste the last 30 or so lines of %LOCALAPPDATA%\gg.badcodes.questy\logs\sidecar.log. For a quest that did not update, also paste the matching lines from the game's output_000.log. Remove your account name, nickname and profile ID first.
+      render: text
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Optional. Drag images in here.

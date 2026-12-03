@@ -1,0 +1,11 @@
+name: Feature request
+description: Suggest something Questy should do.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: The problem it solves in your raids, and how you picture it working.
+    validations:
+      required: true
